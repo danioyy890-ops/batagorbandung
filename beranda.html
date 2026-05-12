@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Siomay Bandung - Modern Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <div class="logo">SiomayBandung</div>
+    <div class="nav-links">
+        <a href="beranda.html">Beranda</a>
+        <a href="menu2.html">Menu</a>
+        <a href="about2.html">About</a>
+        <a href="login2.html">Login</a>
+        <input type="text" id="searchBox" class="search-box" placeholder="🔍Search...">
+    </div>
+</nav>
+
+
+<header>
+    <h1>Siomay Bandung Modern</h1>
+    <p>Fresh - Lezat - Higienis - Olshop Siomay No.1 di Bandung</p>
+</header>
+
+<div class="container">
+    <div class="card">
+         <h2 class="visi-misi-title">Visi</h2>
+<p class="visi-misi-text">
+    Menjadi olshop Siomay Bandung yang paling dipercaya dan digemari, 
+    dengan rasa autentik, kualitas terbaik, serta pelayanan cepat 
+    yang memuaskan pelanggan di seluruh Indonesia.
+</p>
+
+<h2 class="visi-misi-title">Misi</h2>
+<p class="misi-text">
+    1. Menyajikan siomay dengan cita rasa khas Bandung menggunakan bahan segar, halal, dan berkualitas tinggi.<br>
+    2. Menghadirkan layanan pemesanan yang cepat, responsif, dan mudah, baik melalui media sosial maupun platform online.<br>
+    3. Menjaga kebersihan dan keamanan pangan dalam setiap proses produksi dan pengemasan.<br>
+    4. Menciptakan inovasi menu seperti varian sambal, topping, dan paket hemat untuk memenuhi kebutuhan pelanggan.<br>
+    5. Mengutamakan kepuasan dan kepercayaan pelanggan melalui komunikasi yang ramah dan pelayanan after-sales.<br>
+    6. Membangun brand yang kuat melalui promosi kreatif dan konten yang menarik di media sosial.
+</p>
+
+    </div>
+</div>
+<script>
+document.getElementById("searchBox").addEventListener("keydown", function(e) {
+    if (e.key === "Enter") { // tekan Enter
+        const query = this.value.toLowerCase().trim();
+
+        if (query.includes("menu")) {
+            window.location.href = "menu2.html";
+        } else if (query.includes("login")) {
+            window.location.href = "login2.html";
+        } else if (query.includes("tentang") || query.includes("about")) {
+            window.location.href = "about2.html";
+        } else if (query.includes("dasboard")) {
+            window.location.href = "dasboard.html";
+        } else {
+            alert("Maaf, halaman tidak ditemukan.");
+        }
+    }
+});
+</script>
+<!--Start of Tawk.to Script-->
+<script type="text/javascript">
+var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+(function(){
+var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+s1.async=true;
+s1.src='https://embed.tawk.to/69cb345245372f1c4ad3eea8/1jl0s8out';
+s1.charset='UTF-8';
+s1.setAttribute('crossorigin','*');
+s0.parentNode.insertBefore(s1,s0);
+})();
+</script>
+<!--End of Tawk.to Script-->
+</body>
+</html>

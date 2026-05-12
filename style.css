@@ -1,0 +1,262 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: transparent;
+    color: #fff;
+    position: relative;
+}
+
+/* Background gambar blur seluruh halaman */
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url("kartun.jpg") center/cover no-repeat;
+    filter: brightness(0.45);
+    z-index: -1;
+}
+
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 40px;
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+nav .logo {
+    font-size: 22px;
+    font-weight: 600;
+    color: #ff8a00;
+}
+
+nav a {
+    margin-left: 20px;
+    color: #eee;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ff8a00;
+}
+
+header {
+    padding: 150px 100px;
+    text-align: center;
+    background: url("kartun.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+    color: #fff;
+}
+
+/* Overlay gelap agar teks tetap jelas */
+header::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.55);
+    backdrop-filter: blur(2px);
+    z-index: 0;
+}
+
+header h1,
+header p {
+    position: relative;
+    z-index: 1;
+}
+
+
+
+header h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 18px;
+}
+
+.container {
+    width: 85%;
+    margin: auto;
+    padding: 40px 0;
+    
+}
+
+.card {
+    background: rgba(255,255,255,0.05);
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 20px;
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255,255,255,0.1);
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.menu-item {
+    background: rgba(255,255,255,0.06);
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.menu-item:hover {
+    transform: translateY(-8px);
+    background: rgba(255,255,255,0.12);
+}
+
+button {
+    padding: 10px 20px;
+    background: #ff8a00;
+    border: none;
+    border-radius: 8px;
+    color: #fff;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #d46e00;
+}
+.tombol-tutup {
+    text-align: right;
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    font-size: large;
+}
+.btn {
+    background-color: red;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+   position: relative;
+   position: absolute; left: 50%; bottom: ; transform:translateX(-50%) ;
+   margin-top: 2em;
+}
+.visi-misi-title {
+    text-align: center;
+    font-size: 24px;
+    font-weight: 600;
+    color: #ff8a00; /* warna sama seperti logo */
+    margin: 15px 0;
+}
+
+.visi-misi-text {
+    text-align: center;
+    line-height: 1.8;
+}
+.misi-text {
+    text-align: justify;
+    line-height: 1.9;
+    margin: 0 auto;
+    width: 90%;
+    max-width: 750px;
+}
+/* Animasi untuk box login */
+.card {
+    animation: fadeSlide 0.8s ease forwards;
+    opacity: 0;
+    transform: translateY(20px);
+}
+
+@keyframes fadeSlide {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.container p {
+    text-align: justify;
+    line-height: 1.8;
+}
+.map-container {
+    text-align: center;  /* untuk menengahkan iframe horizontal */
+    margin: 20px 0;      /* jarak atas-bawah */
+}
+
+.map-container iframe {
+    max-width: 100%;     /* agar responsif di layar kecil */
+    height: 450px;       /* tinggi tetap */
+    border-radius: 12px; /* opsional, biar lebih rapi */
+}
+.search-box {
+    background: rgba(255, 255, 255, 0.05); /* transparan */
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px); /* efek blur */
+    color: #fff;
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-size: 14px;
+    margin-left: 15px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.search-box::placeholder {
+    color: rgba(255, 255, 255, 0.6); /* placeholder agak transparan */
+}
+
+.search-box:focus {
+    background: rgba(255, 255, 255, 0.1); /* sedikit lebih terang saat fokus */
+    border-color: #ff8a00;
+}
+/* Animasi fade in dan slide ke atas untuk seluruh konten */
+@keyframes fadeInUp {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Terapkan animasi ke container dan card */
+.container, header, nav {
+    animation: fadeInUp 1s ease forwards;
+}
+.card {
+    animation: fadeInUp 1.2s ease forwards; /* sedikit delay lebih panjang untuk card */
+}
+nav {
+    animation-delay: 0.3s;
+}
+header {
+    animation-delay: 0.3s;
+}
+.container {
+    animation-delay: 0.3s;
+}
+.card {
+    animation-delay: 0.3s;
+}
